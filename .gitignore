@@ -1,0 +1,22 @@
+# Maven
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+
+# Test output
+test-output/
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
